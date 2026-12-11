@@ -1,4 +1,4 @@
-# 📊 East vs. Central U.S. Regional Sales & Category Mix Intelligence (2014–2017)
+# 📊 East vs. Central U.S. Regional Sales & Category Mix Intelligence
 
 ![Tableau](https://img.shields.io/badge/Tableau-Desktop%20%26%20Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Role](https://img.shields.io/badge/Role-Business%20Analyst-0A66C2?style=for-the-badge)
@@ -29,7 +29,7 @@
 
 ---
 
-## 📈 Executive KPI Scorecard (`2014-01-03` to `2017-12-30`)
+## 📈 Executive KPI Scorecard
 
 | Metric | Formula / Definition | Primary Region (**East**) | Secondary Region (**Central**) | East vs. Central Variance |
 | :--- | :--- | :---: | :---: | :---: |
@@ -46,8 +46,7 @@
 
 ---
 
-## 📖 1. Business Storyboard — CAR Framework (First-Person Business Analyst POV)
-
+## 📖 1. Business Storyboard — 
 ### 👥 Stakeholders
 - **Vikram Nair** — *Director of Commercial Operations (Executive Sponsor)*
 - **Claire Bennett** — *Director of Sales, East Region*
