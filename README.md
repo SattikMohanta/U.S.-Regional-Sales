@@ -57,10 +57,10 @@
 
 ### 🔹 C — Challenge (Operational Blind Spot & Audit Findings)
 Ahead of our quarterly business review, **Vikram Nair** asked for a head-to-head performance benchmark comparing **Claire Bennett's East territory** (`$678,781`) against **David Kowalski's Central territory** (`$501,240`). Both regional teams were presenting numbers out of separate operational spreadsheets spanning four years (`Jan 3, 2014 – Dec 30, 2017`), leaving four core executive questions unanswered in under 30 seconds:
-1. *Is East outperforming Central purely due to customer count (`14` vs. `13` geographies), or are customers buying larger baskets and higher-ticket items?*
-2. *Which of the 17 product sub-categories drive regional share, and which tail categories create fulfillment drag?*
-3. *How do state-level footprints compare visually without distracting multi-color map clutter?*
-4. *When do monthly demand spikes hit across the 4-year window so procurement and promotions can pre-stage stock?*
+**1. **Is East outperforming Central purely due to customer count (**`14`** **vs.** **`13`** geographies), or are customers buying larger baskets and higher-ticket items?**
+**2.** **Which of the 17 product sub-categories drive regional share, and which tail categories create fulfillment drag?**
+**3.** ***How do state-level footprints compare visually without distracting multi-color map clutter?**
+**4.** **When do monthly demand spikes hit across the 4-year window so procurement and promotions can pre-stage stock?**
 
 During my pre-briefing audit of our initial Tableau draft, I also uncovered **two critical data-quality issues** that would have distorted executive decisions:
 - **Blended `%` Filter Trap:** `Eastern %sales` carried a `Central + East` union filter (`$1,180,021` denominator instead of East-only `$678,781`), artificially compressing East shares and flipping the top two ranks (`Chairs 15.38%` over `Phones 14.66%` instead of East's actual **`Phones #1 at 14.82%`** vs. **`Chairs #2 at 14.18%`**).
