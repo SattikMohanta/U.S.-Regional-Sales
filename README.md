@@ -1,4 +1,4 @@
-# 📊 East vs. Central U.S. Regional Sales & Category Mix Intelligence
+# 📊 U.S. Regional Sales & Category Mix Intelligence
 
 ![Tableau](https://img.shields.io/badge/Tableau-Desktop%20%26%20Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Role](https://img.shields.io/badge/Role-Business%20Analyst-0A66C2?style=for-the-badge)
