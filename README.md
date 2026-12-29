@@ -87,7 +87,7 @@ Pretty charts are easy to publish. Catching the filter leak before QBR and turni
 
 ---
 ### 🔹 C — Challenge (Operational Blind Spot & Audit Findings)
-Ahead of our quarterly business review, **Vikram Nair** asked for a head-to-head performance benchmark comparing **Claire Bennett's East territory** (`$678,781`) against **David Kowalski's Central territory** (`$501,240`). Both regional teams were presenting numbers out of separate operational spreadsheets spanning four years (`Jan 3, 2014 – Dec 30, 2017`), leaving four core executive questions unanswered in under 30 seconds:
+Ahead of our quarterly business review, **Vikram Nair** asked for a head-to-head performance benchmark comparing **Claire Bennett's East territory** (`$678,781`) against **David Kowalski's Central territory** (`$501,240`). Both regional teams were presenting numbers out of separate operational spreadsheets spanning 4 years, leaving four core executive questions unanswered:
 **1. **Is East outperforming Central purely due to customer count (**`14`** **vs.** **`13`** geographies), or are customers buying larger baskets and higher-ticket items?**
 **2.** **Which of the 17 product sub-categories drive regional share, and which tail categories create fulfillment drag?**
 **3.** ***How do state-level footprints compare visually without distracting multi-color map clutter?**
