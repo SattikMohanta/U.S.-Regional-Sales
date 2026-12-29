@@ -77,7 +77,15 @@ Pretty charts are easy to publish. Catching the filter leak before QBR and turni
 - **Sattik Mohanta (Me)** — *Business Analyst (Dashboard Architect & Data QA Lead)*
 
 ---
+- **Vikram Nair (Director of Commercial Operations, Executive Sponsor)** wants distinct-order basket economics—not raw rep headcount or line-item volume—so he can settle the East vs. Central footprint debate, redirect QBR budget away from blind territory hiring, and start closing the +13.3% AOV gap next quarter.
 
+- **Claire Bennett (Director of Sales, East Region)** wants validated category concentration benchmarks and Q4 seasonality curves across Phones ($100.6K), Machines ($66.1K), and Copiers ($480 floor) so she can defend East's +35.4% revenue lead ($678.8K), protect top-tier basket value ($484 AOV), and lock in Q4 peak inventory and quota commitments ahead of the buying surge.
+
+- **David Kowalski (Director of Sales, Central Region)** wants clear trade-off modeling between the Phones/Machines attach gap and high-ticket Copier accounts ($17,500 peak) so he can pick one focused capital-allocation play—rather than spreading reps thin across 17 sub-categories—and build higher-value Q4 pipeline ahead of peak demand.
+
+- **Sattik Mohanta (Business Analyst — Dashboard Architect & Data QA Lead)** wants filter-verified, distinct-order revenue baselines free of multi-region filter leaks and line-item ambiguity so executive leadership can sign off on East vs. Central ($1.18M) territory scorecards with confidence and eliminate post-QBR restatements in the upcoming planning cycle.
+
+---
 ### 🔹 C — Challenge (Operational Blind Spot & Audit Findings)
 Ahead of our quarterly business review, **Vikram Nair** asked for a head-to-head performance benchmark comparing **Claire Bennett's East territory** (`$678,781`) against **David Kowalski's Central territory** (`$501,240`). Both regional teams were presenting numbers out of separate operational spreadsheets spanning four years (`Jan 3, 2014 – Dec 30, 2017`), leaving four core executive questions unanswered in under 30 seconds:
 **1. **Is East outperforming Central purely due to customer count (**`14`** **vs.** **`13`** geographies), or are customers buying larger baskets and higher-ticket items?**
