@@ -41,17 +41,6 @@ Pretty charts are easy to publish. Catching the filter leak before QBR and turni
 
 ---
 
-<details>
-<summary>Alternative Portfolio Titles (for LinkedIn / Resume Customization)</summary>
-
-- *Regional Commercial Performance Benchmark: Primary (East) vs. Secondary (Central) Retail Analytics (2014–2017)*
-- *U.S. Regional Revenue & Category Concentration Dashboard — Executive Decision Pack*
-- *Multi-Region Superstore Sales Intelligence: KPI Parity, Geo Footprint & Peak Seasonality Analysis*
-
-</details>
-
----
-
 ## 🖼️ Visual Evolution Gallery
 
 | Stage | Design Goal | Asset |
