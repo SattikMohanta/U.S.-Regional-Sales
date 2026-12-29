@@ -5,6 +5,9 @@
 ![Dataset](https://img.shields.io/badge/Dataset-Sample%20Superstore%20(2014--2017)-1E293B?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-QA%20Verified%20%26%20Production%20Ready-10B981?style=for-the-badge)
 
+
+> **Comapny:** Crestline Workspace Group
+> **Brief:** a mid-market B2B/B2C office-outfitting and commercial hardware supplier serving 27 US states and territories
 > **Executive Summary:** An end-to-end regional performance benchmarking suite in Tableau comparing **$1,180,021** in 4-year retail sales (`Jan 3, 2014 – Dec 30, 2017`) across **Primary Region (East: $678,781)** and **Secondary Region (Central: $501,240)**—progressing from a rough exploratory workbook to a clean **White Refined Panoramic Cut**, a **Dark-Slate Panoramic Poster**, and an interactive **2-Page Consolidated Executive `.twbx`** featuring KPI parity, Pareto category mix, single-hue geospatial maps, and `2×3` small-multiple monthly trajectories.
 
 <details>
@@ -158,3 +161,32 @@ I proposed replacing separate regional spreadsheets with a **unified, dual-forma
 | **Static Region Filters (`East` vs. `Central`)** | Fixed member filters prevent executives from switching dynamically to `West` or `South` without duplicating sheets. | Bind `[Primary Region]` and `[Secondary Region]` parameters to calculated filter predicates. |
 | **Missing Quotas, Targets & YoY Growth** | `$678,781` vs. `$501,240` establishes relative rank, not whether either territory met its annual budget (`Actual vs. Target %`). | Ingest regional quota tables and add YoY (`2014 → 2017`) growth variance pills. |
 | **Distinct Orders vs. Order Line Items** | Without displaying `COUNTD([Order ID])` directly alongside `Order Line Items` (`2,848` / `2,323`), casual readers may confuse item rows with checkout volume. | Surface both **`Distinct Orders`** (`~1,402` / `~1,174`) and **`Order Line Items`** side-by-side in the KPI strip. |
+
+
+
+
+
+**TL:DR**
+
+
+When Commercial Ops asks why one region is outpacing another by $177.5K, a raw spreadsheet won't give leadership an answer in 10 seconds—and an unvalidated dashboard might give them the wrong one.
+
+I recently audited a 4-year transactional sample extract for Crestline Workspace Group—a mid-market B2B/B2C office-outfitting and commercial hardware supplier serving 27 US states and territories—comparing its flagship East ($678.8K) vs. Central ($501.2K) territories ($1.18M combined). Before publishing the benchmarking suite, pre-QBR QA caught a multi-region filter leak that nearly flipped the #1 category, along with a line-item vs. distinct-order ambiguity that would have skewed ticket-size reporting.
+
+Once the logic was locked down, the revenue gap stopped looking like a footprint story:
+
+The +35.4% lead is a basket-size story, not a headcount story. East holds only +7.2% more customers than Central (674 vs. 629), yet drives +22.6% higher line-item volume (2,848 vs. 2,323) and a +13.3% higher average order value ($484 vs. $427). Central isn't failing to acquire accounts—it’s failing to expand them.
+
+Category concentration exposes where the wallet share lives. The top 4 of 17 sub-categories carry 49.3% of East sales ($334.6K) and 52.0% of Central sales ($260.5K). East pulls ahead on Phones ($100.6K vs. $72.4K) and Machines ($66.1K vs. $26.8K — nearly 2.5× Central).
+
+High-ticket floors and Q4 timing dictate inventory bets. Copiers hold the highest minimum price floor in both regions ($480 East / $320 Central) and Central's single largest order peak ($17,500). Pairing that with 2×3 monthly trend trajectories highlights sharp Q4 surges across Chairs, Phones, Binders, and Copiers.
+
+For a Commercial Ops Lead, this settles the footprint debate: adding reps won't close the gap until attach rates catch up.
+For a Regional Director, it forces a real capital-allocation trade-off before QBR—standardize attach pricing on Phones/Machines, or concentrate enterprise sales capacity on Copiers.
+For Finance, it ensures the forecast reflects distinct-order economics rather than inflated line-item counts.
+
+I packaged this into a dual-format executive Tableau suite (White Panoramic + Dark Slate 2-Page), engineered with Pareto-ranked category tiers, single-hue territory maps, and cross-sheet highlighting so leadership can move from headline gap to root cause in seconds.
+
+Pretty charts are easy to publish. Catching the filter leak before QBR and turning a $177.5K gap into a budget decision is the actual job.
+
+If you were advising the Central director next quarter, where would you place the bet—closing the Machines/Phones attach gap, or doubling down on enterprise Copier accounts?
