@@ -10,7 +10,7 @@
 
 > **Brief:** a mid-market B2B/B2C office-outfitting and commercial hardware supplier serving 27 US states and territories
 
-> **Executive Summary:** An end-to-end regional performance benchmarking suite in Tableau comparing **$1,180,021** in 4-year retail sales (`Jan 3, 2014 – Dec 30, 2017`) across **Primary Region (East: $678,781)** and **Secondary Region (Central: $501,240)** featuring KPI parity, Pareto category mix, single-hue geospatial maps, and `2×3` small-multiple monthly trajectories.
+> **Executive Summary:** An end-to-end regional performance benchmarking suite in Tableau comparing **$1,180,021** in 4-year retail sales across **Primary Region (East: $678,781)** and **Secondary Region (Central: $501,240)** featuring KPI parity, Pareto category mix, single-hue geospatial maps, and `2×3` small-multiple monthly trajectories.
 
 ---
 ## TL:DR
